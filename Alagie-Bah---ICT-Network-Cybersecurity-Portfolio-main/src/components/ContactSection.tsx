@@ -12,13 +12,22 @@ export const ContactSection: React.FC = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [copyError, setCopyError] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
 
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(PERSONAL_INFO.email);
-    setCopiedEmail(true);
-    setTimeout(() => setCopiedEmail(false), 2500);
+  const handleCopyEmail = async () => {
+    setCopyError(null);
+    try {
+      if (!navigator.clipboard?.writeText) {
+        throw new Error('Clipboard access is unavailable in this browser.');
+      }
+      await navigator.clipboard.writeText(PERSONAL_INFO.email);
+      setCopiedEmail(true);
+      window.setTimeout(() => setCopiedEmail(false), 2500);
+    } catch {
+      setCopyError('Could not copy the address. Please select and copy the email address above.');
+    }
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
@@ -118,6 +127,7 @@ export const ContactSection: React.FC = () => {
                       )}
                     </button>
                   </div>
+                  {copyError && <p role="status" className="text-xs text-amber-300">{copyError}</p>}
 
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
