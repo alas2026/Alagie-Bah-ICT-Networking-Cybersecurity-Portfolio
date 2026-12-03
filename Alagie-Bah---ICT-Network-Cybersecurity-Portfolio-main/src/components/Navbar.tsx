@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV }) => {
           </a>
 
           {/* Navigation links with refined gold underlines */}
-          <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-[#B8B8C0]">
+          <nav aria-label="Main navigation" className="hidden md:flex items-center gap-7 text-sm font-medium text-[#B8B8C0]">
             {navLinks.map((link) => (
               <a
                 key={link.label}
@@ -107,6 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV }) => {
               className="p-2 text-[#B8B8C0] hover:text-[#FFD700] rounded-lg border border-[#5C4A1F]/50 bg-[#1C1C20] focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
               aria-label="Toggle navigation menu"
               aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-navigation"
             >
               {isMobileMenuOpen ? <X className="w-5 h-5 text-[#FFD700]" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -116,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV }) => {
 
       {/* Mobile navigation drawer */}
       {isMobileMenuOpen && (
-        <div className="md:hidden border-b border-[#5C4A1F] bg-[#151518]/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 shadow-2xl">
+        <nav id="mobile-navigation" aria-label="Mobile navigation" className="md:hidden border-b border-[#5C4A1F] bg-[#151518]/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 shadow-2xl">
           <div className="space-y-1">
             {navLinks.map((link) => (
               <a
@@ -150,7 +151,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV }) => {
               <span>Contact Me</span>
             </a>
           </div>
-        </div>
+        </nav>
       )}
     </header>
   );
