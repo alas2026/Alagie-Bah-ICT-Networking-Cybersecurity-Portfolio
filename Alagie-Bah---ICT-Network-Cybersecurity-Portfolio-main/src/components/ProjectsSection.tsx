@@ -58,14 +58,22 @@ export const ProjectsSection: React.FC = () => {
                     onError={(e) => {
                       const target = e.currentTarget;
                       target.style.display = 'none';
-                      if (target.parentElement) {
-                        target.parentElement.innerHTML = `
-                          <div class="w-full h-full flex flex-col items-center justify-center bg-[#151518] text-[#B8B8C0] p-4 text-center">
-                            <span class="text-[#D4AF37] font-mono text-xs mb-1">[PROJECT SHOWCASE]</span>
-                            <span class="font-bold text-[#F5F5F5] text-sm">${project.title}</span>
-                          </div>
-                        `;
-                      }
+                      const parent = target.parentElement;
+                      if (!parent) return;
+
+                      const fallback = document.createElement('div');
+                      fallback.className = 'w-full h-full flex flex-col items-center justify-center bg-[#151518] text-[#B8B8C0] p-4 text-center';
+
+                      const label = document.createElement('span');
+                      label.className = 'text-[#D4AF37] font-mono text-xs mb-1';
+                      label.textContent = '[PROJECT SHOWCASE]';
+
+                      const title = document.createElement('span');
+                      title.className = 'font-bold text-[#F5F5F5] text-sm';
+                      title.textContent = project.title;
+
+                      fallback.append(label, title);
+                      parent.append(fallback);
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0D]/90 via-transparent to-transparent pointer-events-none" />
