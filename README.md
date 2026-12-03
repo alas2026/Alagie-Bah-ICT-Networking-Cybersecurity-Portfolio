@@ -4,115 +4,44 @@
 
 *Building Secure Networks. Solving Technical Problems. Creating Digital Solutions.*
 
-Welcome to my personal professional portfolio. This website showcases my professional background, technical capabilities, work experience, education, training, and selected projects in Information and Communication Technology (ICT), Computer Networking, and Cybersecurity.
+This repository contains the source code for my professional portfolio. It presents my ICT background, technical training, work experience, selected projects, and contact information.
 
-**Live Portfolio:** [https://alagie-bah-portfolio.vercel.app/](https://alagie-bah-portfolio.vercel.app/)
+- **Live portfolio:** https://alagie-bah-portfolio.vercel.app/
+- **GitHub profile:** https://github.com/alas2026
+- **LinkedIn:** https://www.linkedin.com/in/alagie-bah-a2351021b/
 
-**GitHub Repository:** [Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio](https://github.com/alas2026/Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio)
+## About
 
----
+I am an ICT professional based in The Gambia, with experience in broadcast operations, telecommunications customer support, and community engagement. I completed the National Diploma in Computer Science programme at the Management Development Institute (MDI); final results are awaited.
 
-## About Me
+My professional interests include IT support, network administration, network security, cybersecurity, and ICT infrastructure.
 
-I am an ICT professional based in The Gambia, with experience in technical support, telecommunications, broadcast operations, and community engagement.
+## Repository layout
 
-My academic background includes the National Diploma in Computer Science programme at the Management Development Institute (MDI), with final results awaited.
+The application source is inside the following directory:
 
-I am passionate about network infrastructure, cybersecurity, IT support, and developing reliable digital solutions.
+```text
+Alagie-Bah---ICT-Network-Cybersecurity-Portfolio-main/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vercel.json
+└── vite.config.ts
+```
 
-I continuously seek opportunities to strengthen my technical knowledge, gain practical experience, and contribute to the development of secure and reliable ICT infrastructure.
+**Important:** Run the npm commands from the application directory, not from the repository root.
 
-## Professional Interests
-
-- Network Administration
-- Network Engineering
-- Cybersecurity and Network Security
-- IT Support and Technical Troubleshooting
-- Systems Administration
-- Infrastructure Management
-- Network Infrastructure and Security Solutions
-
-## Technical Skills
-
-### Networking and Infrastructure
-
-- Cisco Networking
-- Cisco Packet Tracer
-- Network Configuration and Administration
-- IP Addressing and Subnetting
-- VLANs and Routing Fundamentals
-- Network Troubleshooting
-- Network Security Fundamentals
-- Router and Switch Configuration
-
-### Cybersecurity and Systems
-
-- Network Defense
-- Linux and Windows Administration
-- Computer Hardware and Maintenance
-- System Troubleshooting
-- Access Control Lists (ACLs)
-- Basic Network Security Practices
-- Network Monitoring and Analysis
-
-### Software Development and Databases
-
-- Java
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Git and GitHub
-
-## Professional Experience
-
-My professional experience includes:
-
-- **QTV Gambia:** Programs Assistant – broadcast operations, media coordination, and digital asset management.
-- **Qcell Ltd:** Call Center Agent – telecommunications customer service and first-line technical support.
-- **Nova Scotia Gambia Association (NSGA):** Field Staff – community engagement, educational outreach, and field operations.
-
-## Education and Training
-
-- **Management Development Institute (MDI):** National Diploma in Computer Science programme (final results awaited).
-- **Indian Institute of Hardware and Technology (IIHT):** Networking and Network Security training.
-- **QuantumNet Institute of Technology:** Computer Fundamentals, Microsoft Office, A+ and PC Maintenance training.
-- **Cisco Networking Academy:** Networking and related course completions.
-
-## Featured Projects
-
-### 1. Computer-Based Examination System
-
-An academic software project designed to support computer-based examinations and examination management.
-
-**Technologies:**
-- Java
-- MySQL
-- HTML
-- CSS
-- JavaScript
-
-[View Project on GitHub](https://github.com/alas2026/computer-base-exam-system)
-
-### 2. Networking and Cybersecurity Lab
-
-A practical learning project covering network configuration, Cisco Packet Tracer exercises, VLANs, routing, access control lists, and Linux networking.
-
-**Technologies:**
-- Cisco Packet Tracer
-- Cisco IOS
-- Linux CLI
-- Wireshark
-
-### 3. Personal GitHub Projects
-
-A collection of programming exercises, academic projects, networking documentation, and software development work.
-
-[Explore My GitHub Profile](https://github.com/alas2026)
-
-## Website Technologies
-
-This portfolio is developed using modern web technologies:
+## Technology
 
 - React 19
 - TypeScript
@@ -121,105 +50,67 @@ This portfolio is developed using modern web technologies:
 - Motion
 - Lucide React
 
-## Running the Project Locally
+## Run locally
 
-Follow these instructions to download and run the portfolio on your local computer.
+Requirements: Node.js 20.19+ or 22.12+ and npm.
 
-### Requirements
+1. Clone the repository:
 
-Ensure you have the following installed:
+   ```bash
+   git clone https://github.com/alas2026/Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio.git
+   ```
 
-- Node.js 20.19+ or 22.12+
-- npm
-- Git
+2. Enter the application directory:
 
-### Installation Guide
+   ```bash
+   cd Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio/Alagie-Bah---ICT-Network-Cybersecurity-Portfolio-main
+   ```
 
-**Step 1: Clone the repository**
+3. Install dependencies:
 
-Open your terminal and execute:
+   ```bash
+   npm install --legacy-peer-deps
+   ```
 
-```bash
-git clone https://github.com/alas2026/Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio.git
-```
+4. Start the development server:
 
-**Step 2: Navigate into the project directory**
+   ```bash
+   npm run dev
+   ```
 
-```bash
-cd Alagie-Bah-ICT-Networking-Cybersecurity-Portfolio
-```
+5. Create and preview a production build:
 
-**Step 3: Install project dependencies**
+   ```bash
+   npm run build
+   npm run preview
+   ```
 
-```bash
-npm install --legacy-peer-deps
-```
+## Deploy with Vercel
 
-**Step 4: Start the development server**
+The Vercel project must use the application subdirectory as its **Root Directory**:
 
-```bash
-npm run dev
-```
+`Alagie-Bah---ICT-Network-Cybersecurity-Portfolio-main`
 
-Open the local development address displayed in your terminal to access the portfolio.
-
-### Production Build
-
-To generate an optimized production build:
-
-```bash
-npm run build
-```
-
-### Preview Production Build
-
-To preview the production version locally:
-
-```bash
-npm run preview
-```
-
-## Deployment
-
-This portfolio is configured for deployment using [Vercel](https://vercel.com/).
-
-### Vercel Deployment Configuration
-
-| Configuration | Value |
+| Setting | Value |
 |---|---|
-| Framework | Vite |
-| Build Command | `npm run build` |
-| Output Directory | `dist` |
-| Install Command | `npm install --legacy-peer-deps` |
+| Framework preset | Vite |
+| Root directory | `Alagie-Bah---ICT-Network-Cybersecurity-Portfolio-main` |
+| Install command | `npm install --legacy-peer-deps` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
 
-Connect the GitHub repository to Vercel to enable automatic deployments whenever changes are pushed to the configured deployment branch.
+The repository includes a `vercel.json` with the build and output settings. Confirm that the Vercel dashboard's Root Directory matches the path above.
 
-**Live Website:** [Visit My Portfolio](https://alagie-bah-portfolio.vercel.app/)
+## Contact form and privacy
 
-## Contact Information
+The portfolio contact form sends submitted details to FormSubmit.co for email delivery. Form submissions therefore pass through a third-party service. Do not submit passwords, confidential records, or other sensitive information through the form. The recipient address may require FormSubmit's one-time activation before delivery works.
 
-**Alagie Bah**
+## Accuracy and project status
 
-- **Location:** Brufut, The Gambia
-- **Email:** alagiebah11987@gmail.com
-- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/alagie-bah-a2351021b/)
-- **GitHub:** [github.com/alas2026](https://github.com/alas2026)
-- **Portfolio:** [alagie-bah-portfolio.vercel.app](https://alagie-bah-portfolio.vercel.app/)
+Education, training, employment history, skills, and project descriptions should remain consistent with supporting records and the actual state of each project. The MDI programme is described as completed with final results awaited; the diploma is not described as awarded.
+
+Some projects may be works in progress. Their descriptions should distinguish implemented features from planned features.
 
 ---
 
-## Professional Opportunities
-
-I welcome opportunities to connect with professionals, collaborate on technology projects, and contribute to initiatives in:
-
-- IT Support and Technical Operations
-- Network Administration and Engineering
-- Cybersecurity and Network Security
-- Systems Administration
-- ICT Infrastructure Development
-
-Thank you for visiting my portfolio and taking the time to explore my work.
-
-**Building Secure Networks. Solving Technical Problems. Creating Digital Solutions.**
-
-© 2026 Alagie Bah. All Rights Reserved.
+© 2026 Alagie Bah.
