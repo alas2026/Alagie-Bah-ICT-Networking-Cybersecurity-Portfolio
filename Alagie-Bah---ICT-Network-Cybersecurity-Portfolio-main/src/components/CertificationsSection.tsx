@@ -1,9 +1,20 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { TRAINING_CERTIFICATIONS, TrainingItem } from '../data/portfolioData';
 import { ShieldCheck, Network, Terminal, CheckCircle2, ChevronRight, X, Sparkles } from 'lucide-react';
 
 export const CertificationsSection: React.FC = () => {
   const [selectedItem, setSelectedItem] = useState<TrainingItem | null>(null);
+
+  useEffect(() => {
+    if (!selectedItem) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setSelectedItem(null);
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [selectedItem]);
 
   const getCategoryIcon = (category: string) => {
     switch (category) {
@@ -36,13 +47,14 @@ export const CertificationsSection: React.FC = () => {
           </p>
         </div>
 
-        {{/* Course and technical training cards */}}
+        {/* Course and technical training cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {TRAINING_CERTIFICATIONS.map((cert, index) => (
-            <div
+            <button
+              type="button"
               key={cert.id}
               onClick={() => setSelectedItem(cert)}
-              className="bg-[#1C1C20] border border-[#5C4A1F] rounded-xl p-5 hover:border-[#D4AF37] transition-all cursor-pointer flex flex-col justify-between group hover:shadow-lg hover:shadow-[#D4AF37]/10"
+              className="bg-[#1C1C20] border border-[#5C4A1F] rounded-xl p-5 hover:border-[#D4AF37] transition-all cursor-pointer flex flex-col justify-between group hover:shadow-lg hover:shadow-[#D4AF37]/10 text-left w-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFD700]"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3">
@@ -76,14 +88,14 @@ export const CertificationsSection: React.FC = () => {
                   Details <ChevronRight className="w-3.5 h-3.5" />
                 </span>
               </div>
-            </div>
+            </button>
           ))}
         </div>
 
         {/* Detail Modal in Luxury Black and Gold */}
         {selectedItem && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md">
-            <div className="relative w-full max-w-lg bg-[#1C1C20] border border-[#D4AF37] rounded-2xl p-6 sm:p-7 shadow-2xl space-y-4 text-[#F5F5F5]">
+            <div role="dialog" aria-modal="true" aria-labelledby="training-dialog-title" className="relative w-full max-w-lg bg-[#1C1C20] border border-[#D4AF37] rounded-2xl p-6 sm:p-7 shadow-2xl space-y-4 text-[#F5F5F5]">
               <button
                 onClick={() => setSelectedItem(null)}
                 className="absolute top-4 right-4 p-1.5 text-[#B8B8C0] hover:text-[#FFD700] rounded-lg hover:bg-[#24242A] transition-colors"
@@ -98,7 +110,7 @@ export const CertificationsSection: React.FC = () => {
                 <span>Course / Training Details</span>
               </div>
 
-              <h3 className="text-xl font-bold text-[#F5F5F5]">
+              <h3 id="training-dialog-title" className="text-xl font-bold text-[#F5F5F5]">
                 {selectedItem.title}
               </h3>
 

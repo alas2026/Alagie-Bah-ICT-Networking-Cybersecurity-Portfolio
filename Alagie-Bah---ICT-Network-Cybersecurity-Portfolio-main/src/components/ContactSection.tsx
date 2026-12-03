@@ -269,6 +269,8 @@ export const ContactSection: React.FC = () => {
                         id="contact-name"
                         name="name"
                         type="text"
+                        autoComplete="name"
+                        maxLength={80}
                         required
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -285,6 +287,8 @@ export const ContactSection: React.FC = () => {
                         id="contact-email"
                         name="email"
                         type="email"
+                        autoComplete="email"
+                        maxLength={254}
                         required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -320,6 +324,7 @@ export const ContactSection: React.FC = () => {
                       id="contact-message"
                       name="message"
                       rows={5}
+                      maxLength={5000}
                       required
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}

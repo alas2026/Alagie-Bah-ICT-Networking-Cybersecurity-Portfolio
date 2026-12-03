@@ -145,16 +145,30 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
                     onError={(e) => {
                       const target = e.currentTarget;
                       target.style.display = 'none';
-                      if (target.parentElement) {
-                        target.parentElement.innerHTML = `
-                          <div class="w-full h-full flex flex-col items-center justify-center bg-[#151518] text-[#F5F5F5] p-6 text-center">
-                            <div class="w-16 h-16 rounded-full bg-[#1C1C20] border border-[#5C4A1F] flex items-center justify-center text-[#FFD700] mb-3 font-bold text-xl">AB</div>
-                            <span class="font-bold text-lg text-[#F5F5F5]">Alagie Bah</span>
-                            <span class="text-xs text-[#F3E5AB] mt-1">ICT &amp; Cybersecurity Professional</span>
-                            <span class="text-xs text-[#8E8E98] mt-2">Brufut, The Gambia</span>
-                          </div>
-                        `;
-                      }
+                      const parent = target.parentElement;
+                      if (!parent) return;
+
+                      const fallback = document.createElement('div');
+                      fallback.className = 'w-full h-full flex flex-col items-center justify-center bg-[#151518] text-[#F5F5F5] p-6 text-center';
+
+                      const initials = document.createElement('div');
+                      initials.className = 'w-16 h-16 rounded-full bg-[#1C1C20] border border-[#5C4A1F] flex items-center justify-center text-[#FFD700] mb-3 font-bold text-xl';
+                      initials.textContent = 'AB';
+
+                      const name = document.createElement('span');
+                      name.className = 'font-bold text-lg text-[#F5F5F5]';
+                      name.textContent = 'Alagie Bah';
+
+                      const role = document.createElement('span');
+                      role.className = 'text-xs text-[#F3E5AB] mt-1';
+                      role.textContent = 'ICT & Cybersecurity Professional';
+
+                      const location = document.createElement('span');
+                      location.className = 'text-xs text-[#8E8E98] mt-2';
+                      location.textContent = 'Brufut, The Gambia';
+
+                      fallback.append(initials, name, role, location);
+                      parent.append(fallback);
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0D]/90 via-transparent to-transparent pointer-events-none" />
