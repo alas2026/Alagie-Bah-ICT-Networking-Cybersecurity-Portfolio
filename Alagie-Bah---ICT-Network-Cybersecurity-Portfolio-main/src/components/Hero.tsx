@@ -140,6 +140,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
                   <img
                     src={heroPortrait}
                     alt="Alagie Bah - ICT and Cybersecurity Professional"
+                    width={600}
+                    height={600}
+                    fetchPriority="high"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
                     onError={(e) => {
