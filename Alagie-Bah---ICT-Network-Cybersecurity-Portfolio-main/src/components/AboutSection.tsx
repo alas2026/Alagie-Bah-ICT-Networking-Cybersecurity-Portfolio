@@ -57,7 +57,7 @@ export const AboutSection: React.FC = () => {
                   <Tv className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-[#F5F5F5] font-semibold text-sm">Broadcast Media Operations at QTV Gambia</h4>
+                  <h3 className="text-[#F5F5F5] font-semibold text-sm">Broadcast Media Operations at QTV Gambia</h3>
                   <p className="text-xs sm:text-sm text-[#B8B8C0] mt-0.5">
                     Managing program schedules, broadcast asset ingest, digital video archiving, and playout technical coordination in a high-tempo live television environment.
                   </p>
@@ -69,7 +69,7 @@ export const AboutSection: React.FC = () => {
                   <Headset className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-[#F5F5F5] font-semibold text-sm">Customer Care &amp; Technical Support at Qcell Ltd</h4>
+                  <h3 className="text-[#F5F5F5] font-semibold text-sm">Customer Care &amp; Technical Support at Qcell Ltd</h3>
                   <p className="text-xs sm:text-sm text-[#B8B8C0] mt-0.5">
                     Resolving mobile, voice, and data connectivity challenges with rapid active troubleshooting, empathy, and disciplined SLA compliance.
                   </p>
@@ -81,7 +81,7 @@ export const AboutSection: React.FC = () => {
                   <Users className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-[#F5F5F5] font-semibold text-sm">Grassroots Community Engagement with NSGA</h4>
+                  <h3 className="text-[#F5F5F5] font-semibold text-sm">Grassroots Community Engagement with NSGA</h3>
                   <p className="text-xs sm:text-sm text-[#B8B8C0] mt-0.5">
                     Spearheading educational outreach, Magnet Theatre sessions, and field mobilization across the Lower River Region under UNFPA and UNICEF-supported developmental projects.
                   </p>
@@ -93,7 +93,7 @@ export const AboutSection: React.FC = () => {
               <h4 className="text-[#F5F5F5] font-semibold text-base mb-2 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[#D4AF37]" />
                 <span>Professional Vision &amp; Career Focus</span>
-              </h4>
+              </h3>
               <p className="text-sm text-[#B8B8C0] leading-relaxed">
                 With a strong grounding across Cisco network configurations, packet inspection, Linux system administration, and computer hardware maintenance, 
                 I am committed to advancing excellence in <span className="text-[#F3E5AB] font-semibold">Network Administration</span> and <span className="text-[#F3E5AB] font-semibold">Cybersecurity</span>. 
