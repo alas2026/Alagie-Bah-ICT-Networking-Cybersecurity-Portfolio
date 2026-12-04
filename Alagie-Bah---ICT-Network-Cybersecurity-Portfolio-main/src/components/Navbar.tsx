@@ -41,7 +41,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCV }) => {
           <a 
             href="#hero" 
             className="flex items-center gap-2.5 group text-left"
-            aria-label="Alagie Bah - Home"
           >
             <div className="w-9 h-9 rounded-lg bg-[#1C1C20] border border-[#5C4A1F] flex items-center justify-center text-[#D4AF37] font-mono font-bold text-sm group-hover:border-[#D4AF37] group-hover:bg-[#D4AF37]/15 transition-all shadow-sm">
               AB
