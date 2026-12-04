@@ -90,10 +90,10 @@ export const AboutSection: React.FC = () => {
             </div>
 
             <div className="pt-3 border-t border-[#5C4A1F]/50">
-              <h4 className="text-[#F5F5F5] font-semibold text-base mb-2 flex items-center gap-2">
+              <h3 className="text-[#F5F5F5] font-semibold text-base mb-2 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[#D4AF37]" />
                 <span>Professional Vision &amp; Career Focus</span>
-              </h4>
+              </h3>
               <p className="text-sm text-[#B8B8C0] leading-relaxed">
                 With a strong grounding across Cisco network configurations, packet inspection, Linux system administration, and computer hardware maintenance, 
                 I am committed to advancing excellence in <span className="text-[#F3E5AB] font-semibold">Network Administration</span> and <span className="text-[#F3E5AB] font-semibold">Cybersecurity</span>. 
