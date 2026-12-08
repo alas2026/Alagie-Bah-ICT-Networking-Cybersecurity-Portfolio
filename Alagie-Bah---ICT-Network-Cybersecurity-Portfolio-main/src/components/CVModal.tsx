@@ -54,8 +54,9 @@ KEY PROJECTS
 ${PROJECTS.map(p => `• ${p.title} (${p.technologies.join(', ')}) ${p.linkUrl ? `[${p.linkUrl}]` : ''}\n  ${p.description}\n  Highlights:\n${p.highlights.map(h => `    - ${h}`).join('\n')}`).join('\n\n')}
 
 TECHNICAL SKILLS
-• Networking & Infrastructure: Computer Networking, Cisco Networking, Cisco Packet Tracer, Network Administration, Network Security, Network Defense, IT Support
-• Cybersecurity & Systems: Cybersecurity, Network Defense, Linux, Windows, Computer Hardware & Maintenance, Technical Support
+• IT Support & End-User Computing: IT Support, Technical Support, Computer Hardware & Maintenance, Windows, Linux
+• Networking & Infrastructure: Computer Networking, Cisco Networking, Cisco Packet Tracer, Network Administration, VLANs, DHCP, routing, subnetting, FortiGate Firewall
+• Cybersecurity & Systems: Cybersecurity, Network Defense, Access Control Lists (ACLs), operating-system fundamentals
 • Software & Databases: Java, MySQL, HTML, CSS, JavaScript, Git & GitHub
 
 LANGUAGES
@@ -252,8 +253,9 @@ ${SPOKEN_LANGUAGES.map(l => `• ${l.language}: ${l.proficiency}`).join('\n')}
                 Technical Skills Inventory
               </h2>
               <ul className="text-xs text-[#B8B8C0] print:text-slate-800 space-y-1">
-                <li><strong className="text-[#F5F5F5] print:text-black">Networking:</strong> Cisco Networking, Packet Tracer, Network Administration, Network Defense, Security</li>
-                <li><strong className="text-[#F5F5F5] print:text-black">Systems:</strong> Linux, Windows, Hardware &amp; Maintenance, Technical Support, IT Support</li>
+                <li><strong className="text-[#F5F5F5] print:text-black">IT Support:</strong> First-line technical assistance, troubleshooting, computer hardware maintenance and user guidance</li>
+                <li><strong className="text-[#F5F5F5] print:text-black">Networking:</strong> Cisco networking, Packet Tracer, VLANs, DHCP, routing, subnetting and FortiGate firewall</li>
+                <li><strong className="text-[#F5F5F5] print:text-black">Systems &amp; Security:</strong> Windows, Linux, network defense and access control fundamentals</li>
                 <li><strong className="text-[#F5F5F5] print:text-black">Programming:</strong> Java, MySQL, HTML, CSS, JavaScript, Git &amp; GitHub</li>
               </ul>
             </div>

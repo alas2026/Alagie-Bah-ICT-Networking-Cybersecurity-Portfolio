@@ -47,14 +47,14 @@ export interface ProjectItem {
 
 export const PERSONAL_INFO = {
   name: "Alagie Bah",
-  headline: "ICT Support | Network Engineering | Cybersecurity",
+  headline: "IT Support | ICT Operations | Networking & Cybersecurity",
   tagline: "Building Secure Networks. Solving Technical Problems. Creating Digital Solutions.",
   location: "Brufut, The Gambia",
   email: "alagiebah11987@gmail.com",
   linkedIn: "https://www.linkedin.com/in/alagie-bah-a2351021b/",
   github: "https://github.com/alas2026",
-  status: "Available for Network Administration & Cybersecurity Roles",
-  summary: "ICT professional and Programs Assistant based in The Gambia, with practical experience in broadcast operations at QTV Gambia, telecommunications customer and technical support at Qcell Ltd, and community engagement with NSGA. I have completed the National Diploma in Computer Science programme at the Management Development Institute (MDI) and am awaiting the final results. My technical training includes networking and network security at IIHT, alongside computer hardware, maintenance and software troubleshooting at QuantumNet Institute of Technology.",
+  status: "Open to IT Support, ICT Operations & Network Support Opportunities",
+  summary: "IT support and ICT operations professional based in The Gambia, with experience in telecommunications customer and technical support at Qcell Ltd and broadcast operations at QTV Gambia. I have completed the National Diploma in Computer Science programme at the Management Development Institute (MDI) and am awaiting final results. My technical background includes PC repair and maintenance, Windows and Linux fundamentals, Cisco networking, network security, troubleshooting and user-facing technical support.",
   aspirations: "Focused on advancing professional excellence in Network Administration, Cybersecurity, and Infrastructure Engineering to architect resilient digital solutions and secure critical communications networks."
 };
 
@@ -76,41 +76,24 @@ export const SPOKEN_LANGUAGES = [
 
 export const TECHNICAL_SKILLS = [
   {
+    category: "IT Support & End-User Computing",
+    skills: ["IT Support", "Technical Support", "Computer Hardware & Maintenance", "Windows", "Linux"],
+    description: "PC maintenance training, operating-system fundamentals, first-line technical assistance, connectivity troubleshooting and clear user guidance."
+  },
+  {
     category: "Networking & Infrastructure",
-    skills: [
-      "Computer Networking",
-      "Cisco Networking",
-      "Cisco Packet Tracer",
-      "Network Administration",
-      "Network Security",
-      "Network Defense",
-      "IT Support"
-    ],
-    description: "Hands-on configuration of switches, routers, IP addressing schemes, subnetting, topology simulation, and perimeter hardening."
+    skills: ["Computer Networking", "Cisco Networking", "Cisco Packet Tracer", "Network Administration", "Network Security", "FortiGate Firewall"],
+    description: "Practical configuration and troubleshooting of routers, switches, IP addressing, subnetting, VLANs, DHCP, routing and firewall policies."
   },
   {
     category: "Cybersecurity & Systems",
-    skills: [
-      "Cybersecurity",
-      "Network Defense",
-      "Linux",
-      "Windows",
-      "Computer Hardware & Maintenance",
-      "Technical Support"
-    ],
-    description: "System administration across Linux distributions and Windows, PC hardware assembly, diagnostic triage, and defense fundamentals."
+    skills: ["Cybersecurity", "Network Defense", "Access Control Lists (ACLs)", "Linux", "Windows"],
+    description: "Network security fundamentals, device hardening, access controls, operating-system fundamentals and defensive networking practices."
   },
   {
     category: "Software & Databases",
-    skills: [
-      "Java",
-      "MySQL",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Git & GitHub"
-    ],
-    description: "Core object-oriented programming, relational database modeling and queries, web standards, and modern version control workflows."
+    skills: ["Java", "MySQL", "HTML", "CSS", "JavaScript", "Git & GitHub"],
+    description: "Computer science coursework in programming, relational databases, web technologies and version control."
   }
 ];
 
@@ -263,13 +246,13 @@ export const PROJECTS: ProjectItem[] = [
     category: "Software",
     technologies: ["Java", "MySQL", "HTML", "CSS", "JavaScript"],
     description: "An academic project designed to support computer-based examinations and examination management at Management Development Institute (MDI).",
-    extendedSummary: "Developed as a comprehensive academic software project to eliminate paper examination inefficiencies, ensure test paper confidentiality, and provide automated grading with immediate performance feedback. Built with Java core logic, a normalized MySQL relational database, and an intuitive web interface for students and proctors.",
+    extendedSummary: "An academic software project focused on the design of a computer-based examination workflow. The project explores candidate access, examination administration, timed assessments and structured storage of examination information. Features should be treated as project scope until their implementation has been tested and demonstrated.",
     highlights: [
-      "Student authentication and examination access control",
-      "Automated test timer with auto-submit protection",
-      "Randomized question pooling to deter academic misconduct",
-      "Relational MySQL database schemas for candidates, questions, and test scores",
-      "Clean administration panel for examiners to manage exam banks"
+      "Design of student and administrator access workflows",
+      "Planned timed examination and submission workflow",
+      "Question-bank and examination-management requirements",
+      "Relational data modelling for candidates, questions and results",
+      "Academic project scope and implementation documented in the repository"
     ],
     image: projectExamSystem,
     linkText: "GitHub Repo",

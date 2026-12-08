@@ -2,12 +2,15 @@
 
 Personal portfolio for Alagie Bah, an ICT professional based in The Gambia. The site presents professional experience, technical skills, education, training and selected projects.
 
+**Live portfolio:** https://alagie-bah-portfolio.vercel.app/
+
 ## Professional focus
 
-- IT support and technical troubleshooting
-- Computer networking and network administration
-- Network security and cybersecurity foundations
-- Broadcast operations and digital media workflows
+- IT support, end-user assistance and technical troubleshooting
+- Computer hardware maintenance and operating-system fundamentals
+- Computer networking, Cisco configuration and network administration
+- Network security, firewall concepts and cybersecurity foundations
+- Broadcast systems coordination and digital media workflows
 - Telecommunications customer and technical support
 
 ## Education and training

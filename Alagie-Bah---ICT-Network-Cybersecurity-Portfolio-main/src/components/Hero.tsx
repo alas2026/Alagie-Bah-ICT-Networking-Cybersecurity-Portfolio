@@ -27,7 +27,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
             <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-[#B8B8C0]">
               <span className="inline-flex items-center gap-1.5 text-[#F3E5AB] font-medium bg-[#1C1C20] px-3 py-1 rounded-full border border-[#5C4A1F]/60">
                 <span className="w-2 h-2 rounded-full bg-[#FFD700] shadow-[0_0_8px_#FFD700] animate-pulse" />
-                Available for Technical &amp; Network Roles
+                Open to IT Support &amp; ICT Operations Roles
               </span>
               <span aria-hidden="true" className="text-[#5C4A1F]">·</span>
               <span className="inline-flex items-center gap-1 text-[#B8B8C0]">
@@ -42,7 +42,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
                 <span className="text-gold-gradient">Alagie</span> Bah
               </h1>
               <p className="text-base sm:text-lg font-semibold tracking-wide text-[#F3E5AB] leading-relaxed">
-                ICT Professional | Networking &amp; Cybersecurity
+                IT Support &amp; ICT Operations | Networking &amp; Cybersecurity
               </p>
             </div>
 
@@ -55,10 +55,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenCV }) => {
 
             {/* Concise overview */}
             <p className="text-sm sm:text-base text-[#B8B8C0] leading-relaxed max-w-2xl">
-              Completed the National Diploma in Computer Science programme at MDI and currently awaiting final results. Additional training includes networking and network security at IIHT, plus PC repair and maintenance at QuantumNet. 
-              Bringing practical experience across broadcast operations at <span className="text-[#F3E5AB] font-semibold">QTV Gambia</span>, 
-              telecom support at <span className="text-[#F3E5AB] font-semibold">Qcell</span>, and grassroots community advocacy with <span className="text-[#F3E5AB] font-semibold">NSGA</span> (UNFPA &amp; UNICEF-backed). 
-              Dedicated to solving technical challenges and maintaining secure enterprise network environments.
+              I have completed the National Diploma in Computer Science programme at MDI and am awaiting final results. My technical background includes PC repair and maintenance, IT support, Cisco networking and network security. My experience includes customer-facing technical assistance at <span className="text-[#F3E5AB] font-semibold">Qcell</span> and broadcast systems coordination at <span className="text-[#F3E5AB] font-semibold">QTV Gambia</span>, supported by communication and field experience with <span className="text-[#F3E5AB] font-semibold">NSGA</span>. I am interested in helping organisations maintain reliable ICT services, support users and troubleshoot technology issues.
             </p>
 
             {/* Action Buttons: Styled with Luxury Gold System */}

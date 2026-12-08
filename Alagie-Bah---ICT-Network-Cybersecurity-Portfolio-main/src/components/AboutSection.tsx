@@ -29,7 +29,7 @@ export const AboutSection: React.FC = () => {
             About Me
           </h2>
           <p className="text-[#B8B8C0] mt-2 text-sm sm:text-base">
-            Bridging technical precision, enterprise network operations, and people-first communication.
+            Combining practical IT training, technical troubleshooting and people-focused support.
           </p>
         </div>
 
@@ -39,7 +39,7 @@ export const AboutSection: React.FC = () => {
           {/* Left Column: Narrative Professional Summary */}
           <div className="lg:col-span-7 space-y-6 text-[#B8B8C0] leading-relaxed text-sm sm:text-base">
             <p>
-              I am an energetic ICT professional, Programs Assistant, and Network &amp; Cybersecurity enthusiast 
+              I am an ICT support professional and Programs Assistant with a focus on end-user support, computer maintenance, networking and cybersecurity 
               based in <span className="text-[#F3E5AB] font-semibold">Brufut, The Gambia</span>. Having completed the National Diploma programme at the 
               <span className="text-[#F5F5F5] font-semibold"> Management Development Institute (MDI)</span> and currently awaiting final results, 
               I pair computer science foundations with hands-on networking and comprehensive PC repair and maintenance—covering both hardware assembly, diagnostics, component servicing, and system software troubleshooting—acquired through specialized training at the 
@@ -95,9 +95,7 @@ export const AboutSection: React.FC = () => {
                 <span>Professional Vision &amp; Career Focus</span>
               </h3>
               <p className="text-sm text-[#B8B8C0] leading-relaxed">
-                With a strong grounding across Cisco network configurations, packet inspection, Linux system administration, and computer hardware maintenance, 
-                I am committed to advancing excellence in <span className="text-[#F3E5AB] font-semibold">Network Administration</span> and <span className="text-[#F3E5AB] font-semibold">Cybersecurity</span>. 
-                My goal is to architect secure digital infrastructure, troubleshoot complex network environments, and ensure high systems availability for modern organizations.
+                With training in PC repair and maintenance, practical networking knowledge and customer-facing technical support experience, I am focused on delivering dependable <span className="text-[#F3E5AB] font-semibold">IT Support</span> and <span className="text-[#F3E5AB] font-semibold">ICT Operations</span>. I also bring knowledge of network administration and cybersecurity, with the goal of helping organisations maintain reliable systems, assist users and resolve technical issues.
               </p>
             </div>
           </div>
