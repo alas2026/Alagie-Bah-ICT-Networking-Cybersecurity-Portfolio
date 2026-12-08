@@ -3,6 +3,7 @@ import {
   Network, 
   ShieldAlert, 
   Database, 
+  Headset,
   Sparkles
 } from 'lucide-react';
 import { TECHNICAL_SKILLS } from '../data/portfolioData';
@@ -21,8 +22,9 @@ export const SkillsSection: React.FC = () => {
     "Linux": { desc: "Bash shell command line, permissions (chmod/chown), networking tools (ip, netstat, ufw), and system services.", domain: "Systems" },
     "Windows": { desc: "Windows client and administrative utilities, device manager, network adapter configuration, and system maintenance.", domain: "Systems" },
     "Computer Hardware & Maintenance": { desc: "A+ level component assembly, power supply testing, RAM and storage diagnostics, preventive hardware servicing.", domain: "Systems" },
-    "Technical Support": { desc: "First-contact incident diagnosis, structured root-cause isolation, hardware swaps, and user guidance.", domain: "Support" },
-    "IT Support": { desc: "Telecom service support, SIM and APN configuration, peripheral setups, and ticket resolution.", domain: "Support" },
+    "Technical Support": { desc: "First-line technical assistance, issue diagnosis, connectivity troubleshooting and clear user guidance.", domain: "Support" },
+    "IT Support": { desc: "Customer-facing technical assistance, mobile and data connectivity support, SIM and APN configuration, and issue escalation.", domain: "Support" },
+    "FortiGate Firewall": { desc: "Practical familiarity with FortiGate firewall administration and network security policy concepts.", domain: "Security" },
     "Java": { desc: "Object-oriented programming, data structures, application logic, and database connectivity (JDBC).", domain: "Software" },
     "MySQL": { desc: "Relational database schema design, normalized tables, SQL CRUD operations, joins, and integrity constraints.", domain: "Software" },
     "HTML": { desc: "Semantic HTML5 markup structure, accessible forms, document hierarchy, and web page layout.", domain: "Software" },
@@ -33,6 +35,7 @@ export const SkillsSection: React.FC = () => {
 
   const categories = [
     { id: 'all', label: 'All Technical Skills' },
+    { id: 'Support', label: 'IT Support' },
     { id: 'Networking', label: 'Networking & Cisco' },
     { id: 'Security', label: 'Cybersecurity & Defense' },
     { id: 'Systems', label: 'Systems & Hardware' },
@@ -41,6 +44,7 @@ export const SkillsSection: React.FC = () => {
 
   const filteredSkills = Object.entries(skillDetails).filter(([, data]) => {
     if (activeCategory === 'all') return true;
+    if (activeCategory === 'Support') return data.domain === 'Support';
     if (activeCategory === 'Networking') return data.domain === 'Networking';
     if (activeCategory === 'Security') return data.domain === 'Security';
     if (activeCategory === 'Systems') return data.domain === 'Systems' || data.domain === 'Support';
@@ -85,8 +89,8 @@ export const SkillsSection: React.FC = () => {
           </div>
         </div>
 
-        {/* 3 Core Competency Pillars */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        {/* Core Competency Pillars */}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-12">
           {TECHNICAL_SKILLS.map((group, idx) => (
             <div 
               key={group.category}
@@ -94,9 +98,10 @@ export const SkillsSection: React.FC = () => {
             >
               <div className="flex items-center gap-3 mb-3">
                 <div className="p-2.5 rounded-lg bg-[#151518] border border-[#5C4A1F] text-[#D4AF37]">
-                  {idx === 0 && <Network className="w-5 h-5 text-[#D4AF37]" />}
-                  {idx === 1 && <ShieldAlert className="w-5 h-5 text-[#FFD700]" />}
-                  {idx === 2 && <Database className="w-5 h-5 text-[#F3E5AB]" />}
+                  {idx === 0 && <Headset className="w-5 h-5 text-[#D4AF37]" />}
+                  {idx === 1 && <Network className="w-5 h-5 text-[#FFD700]" />}
+                  {idx === 2 && <ShieldAlert className="w-5 h-5 text-[#F3E5AB]" />}
+                  {idx === 3 && <Database className="w-5 h-5 text-[#D4AF37]" />}
                 </div>
                 <div>
                   <span className="text-[11px] font-mono text-[#D4AF37] uppercase tracking-wider">Domain 0{idx + 1}</span>
@@ -129,7 +134,7 @@ export const SkillsSection: React.FC = () => {
               <h3 className="text-base font-semibold text-[#F5F5F5]">Applied Technical Competencies</h3>
               <p className="text-xs text-[#B8B8C0]">Showing {filteredSkills.length} competencies under current filter</p>
             </div>
-            <span className="text-xs font-mono text-[#D4AF37] hidden sm:inline-block">Hands-on Laboratory &amp; Field Validated</span>
+            <span className="text-xs font-mono text-[#D4AF37] hidden sm:inline-block">Training &amp; Practical Experience</span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
