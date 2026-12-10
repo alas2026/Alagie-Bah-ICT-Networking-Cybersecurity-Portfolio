@@ -265,10 +265,13 @@ export const PROJECTS: ProjectItem[] = [
     category: "Networking",
     technologies: ["Cisco Packet Tracer", "Cisco IOS", "Linux CLI", "Network Defense", "Wireshark"],
     description: "Cisco Packet Tracer networking exercises, network configuration, security concepts, troubleshooting, and Linux practice.",
-    extendedSummary: "A comprehensive hands-on virtual laboratory demonstrating enterprise network design and defensive hardening. Encompasses multi-router topologies, inter-VLAN routing, standard and extended Access Control Lists (ACLs), switch port security against MAC flooding, and Linux server hardening.",
+    extendedSummary: "A hands-on virtual laboratory covering enterprise network design, VLAN segmentation, inter-VLAN routing, access control, and troubleshooting. New Packet Tracer activities compare router-on-a-stick routing with Layer 3 switch inter-VLAN routing. The uploaded activity filenames identify the exercises; exact topology settings and completion results should be confirmed in Packet Tracer before being presented as verified outcomes.",
     highlights: [
       "Designed hierarchical multi-switch campus LAN topologies in Cisco Packet Tracer",
       "Configured Cisco 2960 switches with 802.1Q trunking and VLAN segmentation",
+      "Studied router-on-a-stick inter-VLAN routing using the Packet Tracer activity 4.2.7",
+      "Studied Layer 3 switch inter-VLAN routing using the Packet Tracer activity 4.3.8",
+      "Compared router subinterfaces and Layer 3 switch routing interfaces as two inter-VLAN routing approaches",
       "Hardened router interfaces with console passwords, SSH v2, and banner security",
       "Implemented IPv4 subnetting schemes (/24, /26, /30 point-to-point links)",
       "Practiced Linux network diagnostic commands (ip, ping, traceroute, netstat, ufw)"
@@ -350,5 +353,39 @@ $ sudo netstat -tulnp | grep -E ':(22|80|443)'
 $ traceroute -m 15 -q 1 8.8.8.8
 $ ping -c 4 192.168.10.1`,
     notes: "Verifies network interface states, active listening ports, route convergence, and local firewall posture."
+  },
+  {
+    id: "router-on-a-stick",
+    name: "Router-on-a-Stick Inter-VLAN Routing",
+    device: "Cisco Router + VLAN Switch",
+    syntax: `! Reference CLI pattern — replace interface and VLAN values with those in your topology
+Router(config)# interface gigabitEthernet 0/0.10
+Router(config-subif)# encapsulation dot1Q 10
+Router(config-subif)# ip address <VLAN-10-GATEWAY> <SUBNET-MASK>
+Router(config-subif)# exit
+Router(config)# interface gigabitEthernet 0/0.20
+Router(config-subif)# encapsulation dot1Q 20
+Router(config-subif)# ip address <VLAN-20-GATEWAY> <SUBNET-MASK>
+Router(config-subif)# exit
+Switch(config)# interface gigabitEthernet 0/1
+Switch(config-if)# switchport mode trunk`,
+    notes: "Reference workflow for routing between VLANs through router subinterfaces over an 802.1Q trunk. Activity file supplied: 4.2.7-packet-tracer---configure-router-on-a-stick-inter-vlan-routing.pka. Exact VLAN IDs, addressing, interfaces and verification results must be confirmed in the activity."
+  },
+  {
+    id: "layer3-inter-vlan",
+    name: "Layer 3 Switch Inter-VLAN Routing",
+    device: "Cisco Layer 3 Switch",
+    syntax: `! Reference CLI pattern — replace VLAN IDs and gateway addresses with your topology values
+Switch(config)# ip routing
+Switch(config)# interface vlan 10
+Switch(config-if)# ip address <VLAN-10-GATEWAY> <SUBNET-MASK>
+Switch(config-if)# no shutdown
+Switch(config)# interface vlan 20
+Switch(config-if)# ip address <VLAN-20-GATEWAY> <SUBNET-MASK>
+Switch(config-if)# no shutdown
+Switch(config)# interface gigabitEthernet 0/1
+Switch(config-if)# no switchport
+Switch(config-if)# ip address <ROUTED-LINK-IP> <SUBNET-MASK>`,
+    notes: "Reference workflow for routing between VLANs using switch virtual interfaces (SVIs) on a multilayer switch. Activity file supplied: 4.3.8-packet-tracer---configure-layer-3-switching-and-inter-vlan-routing.pka. Confirm device support, topology values and successful tests in Packet Tracer."
   }
 ];
