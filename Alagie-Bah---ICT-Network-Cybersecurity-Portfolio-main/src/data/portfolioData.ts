@@ -276,6 +276,27 @@ export const PROJECTS: ProjectItem[] = [
     image: projectNetworkLab
   },
   {
+    id: "cisco-packet-tracer-labs",
+    title: "Cisco Packet Tracer Networking Labs",
+    category: "Networking",
+    technologies: ["Cisco Packet Tracer", "VLANs", "DHCPv4", "EtherChannel", "STP", "HSRP", "SSH"],
+    description: "A collection of 13 Cisco Packet Tracer activity files configured by me, covering switching, routing, network services, redundancy, security, and troubleshooting.",
+    extendedSummary: "This repository brings together 13 practical Cisco Packet Tracer labs. The published activity files cover DHCPv4, EtherChannel, Layer 3 switching and inter-VLAN routing, router interface configuration, router-on-a-stick, SSH, HSRP, STP loop prevention, switch security, and troubleshooting exercises.",
+    highlights: [
+      "Configure DHCPv4 and implement DHCPv4",
+      "Configure EtherChannel and troubleshoot EtherChannel",
+      "Configure Layer 3 switching and inter-VLAN routing",
+      "Configure router interfaces and router-on-a-stick inter-VLAN routing",
+      "Configure SSH for secure remote access",
+      "Explore HSRP gateway redundancy and STP loop prevention",
+      "Practise switch security and troubleshoot inter-VLAN routing"
+    ],
+    image: projectNetworkLab,
+    linkText: "View 13 Labs on GitHub",
+    linkUrl: "https://github.com/alas2026/Cisco-Packet-Tracer-Networking-Labs",
+    cloneCommand: "git clone https://github.com/alas2026/Cisco-Packet-Tracer-Networking-Labs.git"
+  },
+  {
     id: "github-repos",
     title: "Personal GitHub Projects & Codebase",
     category: "Open Source",
