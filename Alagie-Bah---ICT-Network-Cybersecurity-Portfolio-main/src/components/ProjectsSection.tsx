@@ -135,50 +135,6 @@ export const ProjectsSection: React.FC = () => {
           ))}
         </div>
 
-        {/* Featured Router-on-a-Stick Packet Tracer Lab */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
-          <article className="lg:col-span-2 rounded-2xl border border-[#5C4A1F] bg-[#151518] p-6 sm:p-8">
-            <div className="flex flex-wrap items-center gap-2 mb-3">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-[#FFD700]">Featured Cisco Lab</span>
-              <span className="text-[11px] text-[#B8B8C0] border border-[#5C4A1F] rounded-full px-2 py-0.5">Packet Tracer</span>
-            </div>
-            <h3 className="text-xl sm:text-2xl font-bold text-[#F5F5F5] mb-3">
-              Router-on-a-Stick – Inter-VLAN Routing
-            </h3>
-            <p className="text-sm text-[#B8B8C0] leading-relaxed mb-5">
-              A practical Cisco Packet Tracer exercise demonstrating how a router-on-a-stick configuration enables communication between separate VLANs using router subinterfaces and an 802.1Q trunk.
-            </p>
-            <div className="flex flex-wrap gap-2 text-xs text-[#F3E5AB] mb-6">
-              <span className="rounded-md bg-[#24242A] px-2.5 py-1">VLANs</span>
-              <span className="rounded-md bg-[#24242A] px-2.5 py-1">802.1Q Trunking</span>
-              <span className="rounded-md bg-[#24242A] px-2.5 py-1">Router Subinterfaces</span>
-              <span className="rounded-md bg-[#24242A] px-2.5 py-1">Inter-VLAN Routing</span>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <a href="#router-on-a-stick-lab-details" className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-[#D4AF37] to-[#FFD700] px-4 py-2.5 text-xs font-bold text-[#0B0B0D] hover:brightness-110 transition-all">
-                <Maximize2 className="w-4 h-4" />
-                <span>View Project</span>
-              </a>
-              <a href="/labs/router-on-a-stick-inter-vlan-routing.pka" download className="inline-flex items-center gap-2 rounded-lg border border-[#D4AF37] px-4 py-2.5 text-xs font-semibold text-[#FFD700] hover:bg-[#D4AF37]/10 transition-all">
-                <Terminal className="w-4 h-4" />
-                <span>Download Lab File</span>
-              </a>
-            </div>
-          </article>
-          <aside id="router-on-a-stick-lab-details" className="rounded-2xl border border-[#5C4A1F] bg-[#1C1C20] p-6">
-            <h4 className="text-sm font-bold text-[#F5F5F5] mb-3">Project Overview</h4>
-            <ul className="space-y-2 text-xs text-[#B8B8C0] leading-relaxed">
-              <li>• Create and assign VLANs on a switch.</li>
-              <li>• Configure an 802.1Q trunk between the switch and router.</li>
-              <li>• Configure router subinterfaces and VLAN gateways.</li>
-              <li>• Verify inter-VLAN connectivity in Packet Tracer.</li>
-            </ul>
-            <p className="text-[11px] text-[#8E8E98] mt-4 pt-4 border-t border-[#5C4A1F]/60">
-              Open the downloaded .pka file with Cisco Packet Tracer.
-            </p>
-          </aside>
-        </div>
-
         {/* Interactive Cisco & Linux Lab Configuration Inspector */}
         <div className="bg-[#151518] border border-[#5C4A1F] rounded-2xl p-6 sm:p-8 shadow-2xl">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-6 border-b border-[#5C4A1F]/50">
